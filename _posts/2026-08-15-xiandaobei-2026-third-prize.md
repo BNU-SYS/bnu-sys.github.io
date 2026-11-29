@@ -4,6 +4,7 @@ date: 2026-08-15
 lang: zh
 categories: [news, competition-award]
 tags: [竞赛获奖, 先导杯, 计算机系统能力大赛, 千问, 大模型推理, BNU-SYS]
+cover: /images/awards/xiandaobei-2026-third-prize.jpg
 header:
   image: awards/xiandaobei-2026-third-prize.jpg
 alt_en: /en/xiandaobei-2026-third-prize/

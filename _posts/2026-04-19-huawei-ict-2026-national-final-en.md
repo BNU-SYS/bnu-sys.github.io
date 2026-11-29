@@ -4,6 +4,7 @@ date: 2026-04-19
 lang: en
 categories: [news, competition-award]
 tags: [award, Huawei ICT Competition, Challenge Track, supercomputing, Kunpeng, Ascend, BNU-SYS]
+cover: /images/awards/huawei-ict-2026-poster.jpg
 header:
   image: awards/huawei-ict-2026-poster.jpg
 related: false

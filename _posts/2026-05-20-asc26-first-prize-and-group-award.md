@@ -4,6 +4,7 @@ date: 2026-05-20
 lang: zh
 categories: [news, competition-award]
 tags: [竞赛获奖, ASC, 世界大学生超级计算机竞赛, 超级团队奖, BNU-SYS]
+cover: /images/awards/asc26-first-prize.jpg
 header:
   image: awards/asc26-first-prize.jpg
 alt_en: /en/asc26-first-prize-and-group-award/

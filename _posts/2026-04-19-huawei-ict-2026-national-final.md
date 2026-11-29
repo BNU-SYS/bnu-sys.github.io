@@ -4,6 +4,7 @@ date: 2026-04-19
 lang: zh
 categories: [news, competition-award]
 tags: [竞赛获奖, 华为ICT大赛, 挑战赛, 超智融合, 鲲鹏, 昇腾, BNU-SYS]
+cover: /images/awards/huawei-ict-2026-poster.jpg
 header:
   image: awards/huawei-ict-2026-poster.jpg
 alt_en: /en/huawei-ict-2026-national-final/

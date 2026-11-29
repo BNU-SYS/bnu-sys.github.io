@@ -4,6 +4,7 @@ date: 2026-08-27
 lang: zh
 categories: [news, conference-report]
 tags: [学术会议, Euro-Par, RAG, 大模型推理, BNU-SYS]
+cover: /images/conference/europar-2026-cover.jpg
 header:
   image: conference/europar-2026-cover.jpg
 alt_en: /en/europar-2026-approxrag/
