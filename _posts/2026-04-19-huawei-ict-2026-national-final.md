@@ -4,7 +4,8 @@ date: 2026-04-19
 lang: zh
 categories: [news, competition-award]
 tags: [竞赛获奖, 华为ICT大赛, 挑战赛, 超智融合, 鲲鹏, 昇腾, BNU-SYS]
-cover: /images/awards/huawei-ict-2026-poster.jpg
+header:
+  image: awards/huawei-ict-2026-poster.jpg
 alt_en: /en/huawei-ict-2026-national-final/
 excerpt: "在第十届华为 ICT 大赛中国总决赛·挑战赛中，BNU-SYS「追云者战队」（指导教师：高建花）荣获全国总决赛挑战赛三等奖。"
 ---

@@ -4,7 +4,8 @@ date: 2026-08-15
 lang: zh
 categories: [news, competition-award]
 tags: [竞赛获奖, 先导杯, 计算机系统能力大赛, 千问, 大模型推理, BNU-SYS]
-cover: /images/awards/xiandaobei-2026-third-prize.jpg
+header:
+  image: awards/xiandaobei-2026-third-prize.jpg
 alt_en: /en/xiandaobei-2026-third-prize/
 excerpt: "在 2026 全国大学生计算机系统能力大赛-智能计算创新设计赛（先导杯）全国总决赛中，BNU-SYS「PiedPiper」队荣获三等奖；高建花、石剑君两位老师获优秀指导教师。"
 ---

@@ -3,7 +3,8 @@ title: "Danying Ge Presented at Euro-Par 2026"
 date: 2026-08-27
 categories: [news, conference-report]
 tags: [academic conference, Euro-Par, RAG, large-model inference, BNU-SYS]
-cover: /images/conference/europar-2026-cover.jpg
+header:
+  image: conference/europar-2026-cover.jpg
 excerpt: "At the 32nd International European Conference on Parallel and Distributed Computing (Euro-Par 2026), Danying Ge presented ApproxRAG, an inference acceleration work for retrieval-augmented generation (RAG) that jointly optimizes data movement among disk, host memory, and device memory to achieve up to a 3.66× inference speedup."
 lang: en
 related: false

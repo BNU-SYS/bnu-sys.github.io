@@ -4,7 +4,8 @@ date: 2026-08-27
 lang: zh
 categories: [news, conference-report]
 tags: [学术会议, Euro-Par, RAG, 大模型推理, BNU-SYS]
-cover: /images/conference/europar-2026-cover.jpg
+header:
+  image: conference/europar-2026-cover.jpg
 alt_en: /en/europar-2026-approxrag/
 excerpt: "葛丹颖在第 32 届欧洲并行与分布式计算会议（Euro-Par 2026）上汇报了面向检索增强生成（RAG）的推理加速工作 ApproxRAG，通过协同优化磁盘、主机内存与设备内存的数据流动，实现最高 3.66 倍推理加速。"
 ---

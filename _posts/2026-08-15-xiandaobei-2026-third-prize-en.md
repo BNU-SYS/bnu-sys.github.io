@@ -4,7 +4,8 @@ date: 2026-08-15
 lang: en
 categories: [news, competition-award]
 tags: [award, XianDaoBei, computer system capability, Qwen, large-model inference, BNU-SYS]
-cover: /images/awards/xiandaobei-2026-third-prize.jpg
+header:
+  image: awards/xiandaobei-2026-third-prize.jpg
 related: false
 permalink: /en/xiandaobei-2026-third-prize/
 alt_zh: /news/competition-award/xiandaobei-2026-third-prize/

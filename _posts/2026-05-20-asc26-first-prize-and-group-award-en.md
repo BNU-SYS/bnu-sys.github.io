@@ -4,7 +4,8 @@ date: 2026-05-20
 lang: en
 categories: [news, competition-award]
 tags: [award, ASC, Student Supercomputer Challenge, Group Competition Award, BNU-SYS]
-cover: /images/awards/asc26-first-prize.jpg
+header:
+  image: awards/asc26-first-prize.jpg
 related: false
 permalink: /en/asc26-first-prize-and-group-award/
 alt_zh: /news/competition-award/asc26-first-prize-and-group-award/

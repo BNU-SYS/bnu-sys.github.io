@@ -4,7 +4,8 @@ date: 2026-05-20
 lang: zh
 categories: [news, competition-award]
 tags: [竞赛获奖, ASC, 世界大学生超级计算机竞赛, 超级团队奖, BNU-SYS]
-cover: /images/awards/asc26-first-prize.jpg
+header:
+  image: awards/asc26-first-prize.jpg
 alt_en: /en/asc26-first-prize-and-group-award/
 excerpt: "在 ASC26 世界大学生超级计算机竞赛总决赛中，BNU-SYS 团队荣获一等奖（First Prize），并与多所高校联合摘得超级团队奖（Group Competition Award）。"
 ---
