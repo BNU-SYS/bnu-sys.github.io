@@ -70,6 +70,9 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
   </div>
   {% endfor %}
 </div>
+<div class="news-more-wrap">
+  <a class="news-more-btn" href="{{ '/en/achievements/' | relative_url }}">More</a>
+</div>
 {% else %}
 <p>No papers yet.</p>
 {% endif %}
@@ -80,9 +83,9 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
 
 {% assign award_posts = site.posts | where: "lang", "en" | where_exp: "p", "p.categories contains 'competition-award'" %}
 {% if award_posts.size > 0 %}
-<div class="news-grid">
-  {% for post in award_posts limit: 8 %}
-  <article class="news-card">
+<div class="news-grid{% if award_posts.size > 3 %} is-collapsed{% endif %}" id="award-grid">
+  {% for post in award_posts %}
+  <article class="news-card{% if forloop.index > 3 %} news-card--extra{% endif %}">
     <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
     <p class="news-meta">{{ post.date | date: "%Y-%m-%d" }}</p>
     {% if post.excerpt %}
@@ -91,6 +94,11 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
   </article>
   {% endfor %}
 </div>
+{% if award_posts.size > 3 %}
+<div class="news-more-wrap">
+  <button type="button" class="news-more-btn" data-grid="award-grid" data-more="More" data-less="Show less">More</button>
+</div>
+{% endif %}
 {% else %}
 <p>No award news yet.</p>
 {% endif %}
