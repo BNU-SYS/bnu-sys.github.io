@@ -23,9 +23,9 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
 
 {% assign conference_posts = site.posts | where: "lang", "en" | where_exp: "p", "p.categories contains 'conference-report'" %}
 {% if conference_posts.size > 0 %}
-<div class="news-grid">
-  {% for post in conference_posts limit: 8 %}
-  <article class="news-card{% if post.cover %} has-cover{% endif %}">
+<div class="news-grid{% if conference_posts.size > 3 %} is-collapsed{% endif %}" id="conference-grid">
+  {% for post in conference_posts %}
+  <article class="news-card{% if post.cover %} has-cover{% endif %}{% if forloop.index > 3 %} news-card--extra{% endif %}">
     {% if post.cover %}
     <a class="news-thumb" href="{{ post.url | relative_url }}">
       <img src="{{ post.cover | relative_url }}" alt="{{ post.title }}">
@@ -41,6 +41,11 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
   </article>
   {% endfor %}
 </div>
+{% if conference_posts.size > 3 %}
+<div class="news-more-wrap">
+  <button type="button" class="news-more-btn" data-grid="conference-grid" data-more="More" data-less="Show less">More</button>
+</div>
+{% endif %}
 {% else %}
 <p>No conference/talk news yet.</p>
 {% endif %}
@@ -126,3 +131,16 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
 {% else %}
 <p>No group photos yet.</p>
 {% endif %}
+
+<script>
+(function () {
+  document.querySelectorAll('.news-more-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var grid = document.getElementById(btn.dataset.grid);
+      if (!grid) return;
+      var collapsed = grid.classList.toggle('is-collapsed');
+      btn.textContent = collapsed ? btn.dataset.more : btn.dataset.less;
+    });
+  });
+})();
+</script>

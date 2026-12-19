@@ -20,9 +20,9 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
 
 {% assign conference_posts = site.posts | where: "lang", "zh" | where_exp: "p", "p.categories contains 'conference-report'" %}
 {% if conference_posts.size > 0 %}
-<div class="news-grid">
-  {% for post in conference_posts limit: 8 %}
-  <article class="news-card{% if post.cover %} has-cover{% endif %}">
+<div class="news-grid{% if conference_posts.size > 3 %} is-collapsed{% endif %}" id="conference-grid">
+  {% for post in conference_posts %}
+  <article class="news-card{% if post.cover %} has-cover{% endif %}{% if forloop.index > 3 %} news-card--extra{% endif %}">
     {% if post.cover %}
     <a class="news-thumb" href="{{ post.url | relative_url }}">
       <img src="{{ post.cover | relative_url }}" alt="{{ post.title }}">
@@ -38,6 +38,11 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
   </article>
   {% endfor %}
 </div>
+{% if conference_posts.size > 3 %}
+<div class="news-more-wrap">
+  <button type="button" class="news-more-btn" data-grid="conference-grid" data-more="更多" data-less="收起">更多</button>
+</div>
+{% endif %}
 {% else %}
 <p>暂无学术会议/报告新闻。</p>
 {% endif %}
@@ -123,3 +128,16 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
 {% else %}
 <p>暂无合影。</p>
 {% endif %}
+
+<script>
+(function () {
+  document.querySelectorAll('.news-more-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var grid = document.getElementById(btn.dataset.grid);
+      if (!grid) return;
+      var collapsed = grid.classList.toggle('is-collapsed');
+      btn.textContent = collapsed ? btn.dataset.more : btn.dataset.less;
+    });
+  });
+})();
+</script>

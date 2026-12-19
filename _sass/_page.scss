@@ -631,6 +631,33 @@ $site-max-width: 1180px;
   min-width: 0;
 }
 
+.news-page .news-grid.is-collapsed .news-card--extra {
+  display: none;
+}
+
+.news-more-wrap {
+  text-align: center;
+  margin: -6px 0 22px;
+}
+
+.news-page .news-more-btn {
+  padding: 6px 24px;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  background: #fff;
+  color: #1f4e79;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  cursor: pointer;
+  transition: background .15s, color .15s, border-color .15s;
+}
+
+.news-page .news-more-btn:hover {
+  background: #1f4e79;
+  border-color: #1f4e79;
+  color: #fff;
+}
+
 @media (max-width: 900px) {
   .news-page .news-grid {
     grid-template-columns: 1fr;
