@@ -58,7 +58,7 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
 {% assign latest_papers = years_desc.first.papers %}
 {% if latest_papers and latest_papers.size > 0 %}
 <div class="latest-papers">
-  {% for p in latest_papers limit: 5 %}
+  {% for p in latest_papers limit: 3 %}
   <div class="latest-paper">
     <div class="latest-paper__title">{{ p.title }}</div>
     <div class="latest-paper__meta">{{ p.authors }} · {{ p.venue }}{% if p.ccf and p.ccf != 'None' %} · CCF {{ p.ccf }}{% endif %}</div>
@@ -134,7 +134,7 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
 
 <script>
 (function () {
-  document.querySelectorAll('.news-more-btn').forEach(function (btn) {
+  document.querySelectorAll('.news-more-btn[data-grid]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var grid = document.getElementById(btn.dataset.grid);
       if (!grid) return;

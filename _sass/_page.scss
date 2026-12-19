@@ -641,6 +641,8 @@ $site-max-width: 1180px;
 }
 
 .news-more-btn {
+  display: inline-block;
+  text-decoration: none;
   padding: 6px 24px;
   border: 1px solid #d1d5db;
   border-radius: 999px;

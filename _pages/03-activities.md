@@ -55,7 +55,7 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
 {% assign latest_papers = years_desc.first.papers %}
 {% if latest_papers and latest_papers.size > 0 %}
 <div class="latest-papers">
-  {% for p in latest_papers limit: 5 %}
+  {% for p in latest_papers limit: 3 %}
   <div class="latest-paper">
     <div class="latest-paper__title">{{ p.title }}</div>
     <div class="latest-paper__meta">{{ p.authors }} · {{ p.venue }}{% if p.ccf and p.ccf != 'None' %} · CCF {{ p.ccf }}{% endif %}</div>
@@ -98,9 +98,9 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
 
 {% assign team_building_posts = site.posts | where: "lang", "zh" | where_exp: "p", "p.categories contains 'team-building'" %}
 {% if team_building_posts.size > 0 %}
-<div class="news-grid">
-  {% for post in team_building_posts limit: 8 %}
-  <article class="news-card">
+<div class="news-grid{% if team_building_posts.size > 3 %} is-collapsed{% endif %}" id="teambuilding-grid">
+  {% for post in team_building_posts %}
+  <article class="news-card{% if forloop.index > 3 %} news-card--extra{% endif %}">
     <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
     <p class="news-meta">{{ post.date | date: "%Y-%m-%d" }}</p>
     {% if post.excerpt %}
@@ -109,6 +109,11 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
   </article>
   {% endfor %}
 </div>
+{% if team_building_posts.size > 3 %}
+<div class="news-more-wrap">
+  <button type="button" class="news-more-btn" data-grid="teambuilding-grid" data-more="更多" data-less="收起">更多</button>
+</div>
+{% endif %}
 {% else %}
 <p>暂无团建活动新闻。</p>
 {% endif %}
@@ -131,7 +136,7 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
 
 <script>
 (function () {
-  document.querySelectorAll('.news-more-btn').forEach(function (btn) {
+  document.querySelectorAll('.news-more-btn[data-grid]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var grid = document.getElementById(btn.dataset.grid);
       if (!grid) return;
