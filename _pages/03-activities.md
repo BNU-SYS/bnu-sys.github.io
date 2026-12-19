@@ -67,6 +67,9 @@ description: "BNU-SYS 团队新闻：学术会议/报告、最新论文、竞赛
   </div>
   {% endfor %}
 </div>
+<div class="news-more-wrap">
+  <a class="news-more-btn" href="{{ '/achievements/' | relative_url }}">更多</a>
+</div>
 {% else %}
 <p>暂无论文。</p>
 {% endif %}
