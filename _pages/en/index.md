@@ -101,9 +101,9 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
 
 {% assign team_building_posts = site.posts | where: "lang", "en" | where_exp: "p", "p.categories contains 'team-building'" %}
 {% if team_building_posts.size > 0 %}
-<div class="news-grid">
-  {% for post in team_building_posts limit: 8 %}
-  <article class="news-card">
+<div class="news-grid{% if team_building_posts.size > 3 %} is-collapsed{% endif %}" id="teambuilding-grid">
+  {% for post in team_building_posts %}
+  <article class="news-card{% if forloop.index > 3 %} news-card--extra{% endif %}">
     <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
     <p class="news-meta">{{ post.date | date: "%Y-%m-%d" }}</p>
     {% if post.excerpt %}
@@ -112,6 +112,11 @@ description: "BNU-SYS news: conferences/talks, latest papers, awards, team activ
   </article>
   {% endfor %}
 </div>
+{% if team_building_posts.size > 3 %}
+<div class="news-more-wrap">
+  <button type="button" class="news-more-btn" data-grid="teambuilding-grid" data-more="More" data-less="Show less">More</button>
+</div>
+{% endif %}
 {% else %}
 <p>No team activity news yet.</p>
 {% endif %}
